@@ -1,3 +1,14 @@
+# The other two web addresses lead to throughbeinghuman.com.
+# When the new book has its own page, point thepredictiveenvironment.com at it.
+http://thepredictiveenvironment.com/* https://throughbeinghuman.com/ 301!
+http://www.thepredictiveenvironment.com/* https://throughbeinghuman.com/ 301!
+https://thepredictiveenvironment.com/* https://throughbeinghuman.com/ 301!
+https://www.thepredictiveenvironment.com/* https://throughbeinghuman.com/ 301!
+http://philipplowright.com/* https://throughbeinghuman.com/ 301!
+http://www.philipplowright.com/* https://throughbeinghuman.com/ 301!
+https://philipplowright.com/* https://throughbeinghuman.com/ 301!
+https://www.philipplowright.com/* https://throughbeinghuman.com/ 301!
+
 # Addresses from the previous version of the site.
 /matbh-companion /making-architecture-through-being-human 301!
 /matbh-companion.html /making-architecture-through-being-human 301!
