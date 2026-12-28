@@ -100,6 +100,24 @@ h3 a:hover { text-decoration: underline; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 32px; font-weight: 700; }
 .links a { padding: 8px 0; }
 
+/* Email address with a copy button */
+.email { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.address { font-weight: 700; user-select: all; overflow-wrap: anywhere; }
+.email.large .address { font-size: clamp(1.0625rem, 1.4vw, 1.1875rem); }
+.copy {
+  padding: 8px 14px;
+  border: 2px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.copy[hidden] { display: none; }
+.copy:hover { text-decoration: underline; }
+.copy:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
 /* Home: five books in a row, grouped by question.
    They stay in a row down to 780px, and become a list below that. */
 .groups { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 clamp(14px, 2vw, 28px); }
