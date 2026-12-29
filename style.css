@@ -205,8 +205,11 @@ h3 a:hover { text-decoration: underline; }
 /* Teaching page */
 .draw { width: 100%; height: auto; }
 .cards { display: grid; gap: 32px clamp(20px, 3vw, 36px); align-items: start; }
-.cards.three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
-.cards.four { grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); }
+/* Rows stay whole: three across or one, four across or two by two. */
+.topic-body { container-type: inline-size; }
+.cards.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@container (min-width: 480px) { .cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container (min-width: 580px) { .cards.four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .card { display: flex; flex-direction: column; gap: 12px; }
 .card > .draw { max-width: 300px; }
 .card figcaption { display: flex; flex-direction: column; gap: 4px; }
