@@ -181,6 +181,17 @@ h3 a:hover { text-decoration: underline; }
   line-height: 1.5;
 }
 
+/* Links to the other books at the foot of a book page */
+.more-books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 24px clamp(24px, 4vw, 48px);
+  margin-top: 28px;
+  border-top: 2px solid var(--ink);
+  padding-top: 24px;
+}
+.more-books .stack { gap: 6px; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
