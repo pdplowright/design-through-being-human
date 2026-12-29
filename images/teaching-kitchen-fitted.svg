@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="960" height="600" viewBox="0 0 960 600"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#0A0A0A;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st1{fill:none;stroke:#0A0A0A;stroke-width:7.2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+</style>
+<g id="black-lines">
+	<path class="st0" d="M32,560h896"/>
+	<path class="st1" d="M80,320h800v240H80V320z M280,320v240 M480,320v240 M680,320v240"/>
+	<path class="st1" d="M56,320h848"/>
+	<path class="st1" d="M80,48h288v144H80V48z M224,48v144 M672,48h208v144H672V48z"/>
+	<path class="st1" d="M472,48v72l-56,72h208l-56-72V48"/>
+	<path class="st1" d="M448,304h56 M536,304h56"/>
+	<path class="st1" d="M464,304v-48h112v48 M576,272h32"/>
+	<path class="st1" d="M184,320v-56c0-32,48-32,48,0v12"/>
+	<path class="st1" d="M248,416v32 M448,416v32 M512,416v32 M712,416v32"/>
+	<path class="st1" d="M720,320v-40h48v40 M792,320v-64h32v64"/>
+</g>
+<g id="orange-lines">
+</g>
+</svg>

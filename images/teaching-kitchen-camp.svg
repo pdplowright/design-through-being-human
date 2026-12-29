@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="960" height="600" viewBox="0 0 960 600"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#0A0A0A;stroke-width:7.2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st1{fill:none;stroke:#0A0A0A;stroke-width:12;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st2{fill:none;stroke:#0A0A0A;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+</style>
+<g id="black-lines">
+	<path class="st0" d="M32,560h896"/>
+	<path class="st1" d="M120,344h720"/>
+	<path class="st0" d="M168,344l-32,216 M792,344l32,216 M136,560l104-216 M824,560L720,344"/>
+	<path class="st0" d="M352,344v-80h256v80 M352,264l24-96h208l24,96"/>
+	<path class="st2" d="M384,264v-40h104v40 M488,236h32"/>
+	<circle class="st0" cx="416" cy="308" r="12"/>
+	<circle class="st0" cx="544" cy="308" r="12"/>
+	<path class="st2" d="M176,344V240h104v104 M208,240v-24h40v24 M176,320h-24v16"/>
+	<path class="st2" d="M664,344v-48h48v48 M736,344v-72h48v72"/>
+	<path class="st0" d="M352,344v128h248V344 M400,344v104 M476,344v104 M552,344v104"/>
+</g>
+<g id="orange-lines">
+</g>
+</svg>
