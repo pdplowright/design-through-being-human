@@ -43,7 +43,7 @@
     if (save) try { localStorage.setItem(KEY, JSON.stringify(list.map(function (i) { return { was: was[i], n: i, now: items[i].innerHTML }; }))); } catch (e) { status.textContent = list.length + " changes, not saved. Copy them before you leave."; }
   }
   try {
-    (JSON.parse(localStorage.getItem(KEY)) || []).forEach(function (s) { if (was[s.n] === s.was) items[s.n].innerHTML = s.now; });
+    (JSON.parse(localStorage.getItem(KEY)) || []).forEach(function (s) { var n = was[s.n] === s.was ? s.n : was.indexOf(s.was); if (n > -1) items[n].innerHTML = s.now; });
   } catch (e) {}
 
   items.forEach(function (e) {
