@@ -9,6 +9,11 @@ http://www.philipplowright.com/* https://throughbeinghuman.com/about 301!
 https://philipplowright.com/* https://throughbeinghuman.com/about 301!
 https://www.philipplowright.com/* https://throughbeinghuman.com/about 301!
 
+# /teaching is kept for a page that lists all the teaching pages. Until there is more than one, it leads to Four questions.
+# When that page exists: add teaching.html, delete these two lines, and point the Teaching link in every header at it.
+/teaching /four-questions 302!
+/teaching.html /four-questions 302!
+
 # Addresses from the previous version of the site.
 /matbh-companion /making-architecture-through-being-human 301!
 /matbh-companion.html /making-architecture-through-being-human 301!

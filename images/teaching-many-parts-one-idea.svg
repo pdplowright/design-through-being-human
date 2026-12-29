@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 360 240" width="360" height="240"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#0A0A0A;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:8;}
+	.st1{fill:#0A0A0A;stroke:#0A0A0A;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:8;}
+	.st2{fill:#FFFFFF;stroke:#FF7B00;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:8;}
+</style>
+<path class="st0" d="M40,48l252,68"/>
+<circle class="st1" cx="40" cy="48" r="12"/>
+<path class="st0" d="M28,132l264-16"/>
+<circle class="st1" cx="28" cy="132" r="12"/>
+<path class="st0" d="M150,194.2L292,116"/>
+<circle class="st1" cx="52" cy="192" r="12"/>
+<path class="st0" d="M120,28l172,88"/>
+<circle class="st1" cx="120" cy="28" r="12"/>
+<path class="st0" d="M108,92l184,24"/>
+<circle class="st1" cx="108" cy="92" r="12"/>
+<path class="st0" d="M52,192l240-76"/>
+<circle class="st1" cx="150" cy="194.2" r="12"/>
+<g id="orange-lines">
+	<circle class="st2" cx="292" cy="116" r="24"/>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="960" height="600" viewBox="0 0 960 600"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#0A0A0A;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st1{fill:none;stroke:#0A0A0A;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st2{fill:none;stroke:#0A0A0A;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st3{fill:none;stroke:#0A0A0A;stroke-width:7.2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st4{fill:none;stroke:#FF7B00;stroke-width:7.2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+	.st5{fill:#FFFFFF;stroke:#0A0A0A;stroke-width:7.2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16;}
+</style>
+<path class="st0" d="M32,560h896"/>
+<path class="st1" d="M480,88v160"/>
+<path class="st2" d="M408,296h144v72c0,32-144,32-144,0V296z M408,296c0-64,144-64,144,0"/>
+<path class="st3" d="M448.9,521.4L372,533.9l4,18.1l216-48l-3.6-21.7l-102.2,33.1 M503.5,523.7l-114.2-44.9L384,504l200,48l4.4-16
+	l-72.2-15.2"/>
+<path class="st2" d="M728,560c0-64,128-64,128,0 M96,560v-64h120v64 M96,496h120"/>
+<g id="orange-lines">
+	<path class="st4" d="M480,504c-48-24-32-56-8-88c4,32,48,32,36,64C504,496,496,504,480,504z"/>
+</g>
+<path class="st5" d="M480,88l199,472h17L480,88L255,560h20L480,88 M480,88l60,472h-16L480,88"/>
+</svg>
