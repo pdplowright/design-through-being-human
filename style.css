@@ -196,7 +196,6 @@ h3 a:hover { text-decoration: underline; }
 /* Teaching page */
 .draw { width: 100%; height: auto; }
 .cards { display: grid; gap: 32px clamp(20px, 3vw, 36px); align-items: start; }
-.cards.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
 .cards.three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
 .cards.four { grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); }
 .card { display: flex; flex-direction: column; gap: 12px; }
